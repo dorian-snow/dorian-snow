@@ -6,7 +6,7 @@
 
 <div align="center">
 
-**[strawpage](https://dorian-rogers.straw.page/) , [pronouns.page](https://en.pronouns.page/@Dorian-Rogers)**
+**[strawpage](https://dorian-snow.straw.page) , [pronouns.page](https://en.pronouns.page/@Dorian-Snow)**
 
 </div>
 
